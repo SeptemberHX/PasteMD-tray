@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=PasteMD Tray
+GenericName=Markdown Converter
+Comment=Convert Markdown/AI chats to WPS with editable formulas
+Exec=/usr/bin/pastemd-tray
+Icon=pastemd
+Terminal=false
+Categories=Utility;Office;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true

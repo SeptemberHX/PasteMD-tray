@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Packages
+packages/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# Temp files
+*.log
+*.tmp
+wps_clipboard/
+text_html
+
+# Debian build
+debian/pastemd-tray/
+debian/*.debhelper.log
+debian/*.substvars
+debian/files

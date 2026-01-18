@@ -1,0 +1,30 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	# PyInstaller should have already built dist/pastemd-tray
+	test -f dist/pastemd-tray || (echo "Error: Run ./build.sh first to create dist/pastemd-tray" && exit 1)
+
+override_dh_auto_install:
+	dh_install
+	# Install icons with correct names
+	mkdir -p debian/pastemd-tray/usr/share/icons/hicolor/16x16/apps
+	mkdir -p debian/pastemd-tray/usr/share/icons/hicolor/24x24/apps
+	mkdir -p debian/pastemd-tray/usr/share/icons/hicolor/32x32/apps
+	mkdir -p debian/pastemd-tray/usr/share/icons/hicolor/48x48/apps
+	mkdir -p debian/pastemd-tray/usr/share/icons/hicolor/64x64/apps
+	mkdir -p debian/pastemd-tray/usr/share/icons/hicolor/128x128/apps
+	mkdir -p debian/pastemd-tray/usr/share/icons/hicolor/256x256/apps
+	mkdir -p debian/pastemd-tray/usr/share/icons/hicolor/512x512/apps
+	cp pastemd-16.png debian/pastemd-tray/usr/share/icons/hicolor/16x16/apps/pastemd.png
+	cp pastemd-24.png debian/pastemd-tray/usr/share/icons/hicolor/24x24/apps/pastemd.png
+	cp pastemd-32.png debian/pastemd-tray/usr/share/icons/hicolor/32x32/apps/pastemd.png
+	cp pastemd-48.png debian/pastemd-tray/usr/share/icons/hicolor/48x48/apps/pastemd.png
+	cp pastemd-64.png debian/pastemd-tray/usr/share/icons/hicolor/64x64/apps/pastemd.png
+	cp pastemd-128.png debian/pastemd-tray/usr/share/icons/hicolor/128x128/apps/pastemd.png
+	cp pastemd-256.png debian/pastemd-tray/usr/share/icons/hicolor/256x256/apps/pastemd.png
+	cp pastemd-512.png debian/pastemd-tray/usr/share/icons/hicolor/512x512/apps/pastemd.png
+	# Ensure executable
+	chmod +x debian/pastemd-tray/usr/bin/pastemd-tray

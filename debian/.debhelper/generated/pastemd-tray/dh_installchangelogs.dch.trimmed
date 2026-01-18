@@ -1,0 +1,9 @@
+pastemd-tray (1.0.0) unstable; urgency=medium
+
+  * Initial release
+  * Markdown to WPS conversion with formula support
+  * AI chat content support (ChatGPT, Claude, DeepSeek)
+  * System tray integration
+  * Automatic content type detection
+
+ -- Your Name <your.email@example.com>  Thu, 16 Jan 2025 22:00:00 +0800
